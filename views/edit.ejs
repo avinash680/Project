@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>student info</title>
+</head>
+<body>
+          <h4>Edit Detail</h4>
+        
+          <p> name: <%= user.name %></p>
+          <p> id: <%= user.id %></p>
+          <p> gamil: <%= user.gmail %></p> 
+          <form method="POST"   action="/users/<%= user._id %>?_method=PUT">
+          <textarea  name="description"> <%= user.description %></textarea>
+          <button>edit</button>
+          </form>
+</body>
+</html>
